@@ -5,9 +5,9 @@
     <classes>
       <class name="Automation.MyTestCases">
         <methods>
-          <include name="AddItemToThecart1"/>
           <include name="mySetUp"/>
           <include name="AfterMyTest"/>
+          <include name="AddItemToThecart12"/>
         </methods>
       </class> <!-- Automation.MyTestCases -->
     </classes>
